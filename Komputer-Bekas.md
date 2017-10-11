@@ -1,0 +1,11 @@
+# Komputer Bekas
+Pusat <a href="https://www.spartacom.co.id">terima komputer bekas</a> dibentuk pada tahun 2005 sebagai pusat percontohan Fakultas Teknik Mesin dan merupakan pusat pertama di jakarta. Center menggunakan bahan mahal dan dapat didaur ulang. Ini didedikasikan untuk melindungi lingkungan yang bersih dan sehat secara ekologis dan harus berkembang menjadi pusat keuntungan yang akan bekerja di lingkungan Fakultas.
+
+Pendekatan pro untuk menghidupkan kembali PC adalah dengan melakukan instalasi yang bersih (lihat di <a href="https://www.spartacom.co.id">terima komputer bekas</a>). Itu dasarnya di mana Anda melibas komputer bekas Anda: 
+semuanya dirobohkan dan dibangun kembali. Sayangnya, hal itu membutuhkan pengangkatan berat yang serius, karena setiap program harus diinstal ulang dan semua pengaturan Anda dimasukkan kembali ke tempatnya. Jadi kita akan menyimpannya untuk artikelnya sendiri.
+
+Dalam hal ini, kita akan lebih banyak melakukan operasi. Langkah-langkah berikut harus seperti pisau bedah untuk membantu menghapus hal-hal yang memperlambat Anda dengan hati-hati.
+
+Kemudian, Anda akan ditanya beberapa pertanyaan seperti <a href="https://agrisk.umn.edu/Account/Profile/sparta_com">https://agrisk.umn.edu/Account/Profile/sparta_com</a>, jika layarnya rusak, dan jika Anda mematikan beberapa fitur keamanan. Akhirnya, Anda bisa mendapatkan penawaran untuk berapa banyak yang mungkin Anda dapatkan kembali untuk perangkat Anda. Anda kemudian dapat mencetak kutipan dan membawa perangkat ke Staples atau melanjutkan secara online dengan menambahkannya ke keranjang Anda dan mengikuti petunjuk lainnya.
+
+Tempat teraman untuk dijual adalah <a href="https://www.flickr.com/people/spartacom1">https://www.flickr.com/people/spartacom1</a>. Ini juga memiliki khalayak terbesar, namun juga akan menghabiskan biaya sekitar 15-20 persen dari harga jual dalam biaya (pada saat Anda memperhitungkan biaya PayPal dan fakta bahwa ebay sekarang mengambil potongan 10 persen dari ongkos kirim dan kemasannya biaya serta harga jual akhir).
